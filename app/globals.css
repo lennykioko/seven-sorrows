@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  /* Kibeho palette — the blue veil and white gown of Nyina wa Jambo,
+     with a thread of gold. */
+  --color-bg: #F8F7F3;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F1F4F9;
+  --color-border: #E1E5EC;
+  --color-text: #1B2233;
+  --color-text-muted: #5C6372;
+  --color-accent: #1D4589;
+  --color-accent-strong: #15336A;
+  --color-accent-soft: #E6EDF8;
+  --color-scripture-bg: #F2F5FA;
+  --color-scripture-border: #B8925A;
+  --color-gold: #A9813F;
+  --color-sorrow: #8E2431;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-accent);
+  color: var(--color-surface);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+  border-radius: 0 0 0.25rem 0;
+}
+.skip-link:focus { left: 0; }
+
+.prose {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--color-text);
+  max-width: 680px;
+}
+.prose p { margin: 0 0 1em; }
+.prose p:last-child { margin-bottom: 0; }
+.prose a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.prose a:hover { text-decoration-thickness: 2px; }
+.prose em { font-style: italic; }
+.prose strong { font-weight: 700; }
+.prose blockquote {
+  font-size: 1.0625rem;
+  font-style: italic;
+  background: var(--color-scripture-bg);
+  border-left: 3px solid var(--color-scripture-border);
+  padding: 1.25rem 1.25rem 1.25rem 1.5rem;
+  margin: 1.5em 0;
+  border-radius: 0 4px 4px 0;
+  color: var(--color-text);
+}
+.prose blockquote p { margin: 0 0 0.75em; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+
+/* Prayer text — set in a gentle serif so it reads like a prayer book. */
+.prayer {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  line-height: 1.8;
+  max-width: 680px;
+}
+.prayer p { margin: 0 0 0.9em; }
+.prayer p:last-child { margin-bottom: 0; }
+
+.scripture-citation {
+  display: block;
+  font-style: normal;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  font-size: 0.9em;
+  color: var(--color-text-muted);
+  margin-top: 0.5em;
+}
+
+.ornament {
+  display: inline-block;
+  color: var(--color-gold);
+  letter-spacing: 0.4em;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-text-muted);
+}
