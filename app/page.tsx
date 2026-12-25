@@ -103,7 +103,7 @@ export default function HomePage() {
       {/* Ways to pray */}
       <section aria-labelledby="ways-heading" className="mt-14 pt-10 border-t border-border">
         <h2 id="ways-heading" className="eyebrow mb-5">
-          Ways to pray
+          Where to begin
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {WAYS.map((w) => (
