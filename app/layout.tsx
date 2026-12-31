@@ -23,13 +23,13 @@ const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://seven-sorrows-rosary.vercel.app";
 const siteName = "The Seven Sorrows Rosary";
 const siteDescription =
-  "Pray the Rosary of the Seven Sorrows of Mary, revived through Our Lady of Kibeho — the seven sorrows with scripture and prayers, guided videos, a printable prayer booklet, and the promises of the devotion.";
+  "Pray the Rosary of the Seven Sorrows of Mary, revived through Our Lady of Kibeho: the seven sorrows with scripture and prayers, guided videos, a printable prayer booklet, and the promises of the devotion.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteName,
-    template: `%s — Seven Sorrows Rosary`,
+    template: `%s | Seven Sorrows Rosary`,
   },
   description: siteDescription,
   applicationName: "Seven Sorrows Rosary",
@@ -119,7 +119,7 @@ export default function RootLayout({
                 <em>“Look and see: is there any sorrow like my sorrow?”</em>
               </blockquote>
               <div className="mt-2 text-[13px] font-bold uppercase tracking-[0.14em] text-text-muted">
-                — Lamentations 1:12
+                Lamentations 1:12
               </div>
               <p className="mt-8 text-[11px] leading-relaxed text-text-muted max-w-2xl mx-auto">
                 Scripture excerpts adapted from the New American Bible, Revised

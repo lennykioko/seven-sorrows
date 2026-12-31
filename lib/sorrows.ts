@@ -33,7 +33,7 @@ export const SORROWS: Sorrow[] = [
     shortTitle: "Prophecy of Simeon",
     scriptureRef: "Luke 2:22–35",
     scriptureText:
-      "Simeon blessed them and said to Mary his mother, “Behold, this child is destined for the fall and rise of many in Israel, and to be a sign that will be contradicted — and you yourself a sword will pierce — so that the thoughts of many hearts may be revealed.”",
+      "Simeon blessed them and said to Mary his mother, “Behold, this child is destined for the fall and rise of many in Israel, and to be a sign that will be contradicted (and you yourself a sword will pierce) so that the thoughts of many hearts may be revealed.”",
     reflection:
       "At Jesus’ presentation in the Temple, Simeon, guided by the Holy Spirit, recognized Him as the promised Messiah and praised God. He foretold Jesus’ saving mission and future opposition, and Mary’s sorrow. Mary accepted the prophecy, lovingly bearing joy and foreknowledge of her Son’s suffering, with steadfast faith and obedience.",
     prayer: [
@@ -228,7 +228,7 @@ export const SEVEN_GRACES: string[] = [
   "I will console them in their pains, and I will accompany them in their work.",
   "I will give them as much as they ask for, as long as it does not oppose the adorable will of my divine Son or the sanctification of their souls.",
   "I will defend them in their spiritual battles with the infernal enemy, and I will protect them at every instant of their lives.",
-  "I will visibly help them at the moment of their death — they will see the face of their Mother.",
+  "I will visibly help them at the moment of their death, and they will see the face of their Mother.",
   "I have obtained this grace from my divine Son: that those who propagate this devotion to my tears and sorrows will be taken directly from this earthly life to eternal happiness, since all their sins will be forgiven, and my Son and I will be their eternal consolation and joy.",
 ];
 
@@ -245,27 +245,27 @@ export const VISIONARIES: Visionary[] = [
     name: "Alphonsine Mumureke",
     first: "From 28 November 1981",
     summary:
-      "A young student at Kibeho College, a girls’ secondary school run by religious sisters. She was serving in the dining hall when she heard a voice call her, and saw a woman of indescribable beauty, dressed in a seamless white gown with a white veil, her hands joined in prayer. Asked who she was, the woman answered, “Ndi Nyina wa Jambo” — “I am the Mother of the Word.” Our Lady asked that her companions have more faith, and that people pray with sincerity.",
+      "A young student at Kibeho College, a girls’ secondary school run by religious sisters. She was serving in the dining hall when she heard a voice call her, and saw a woman of indescribable beauty, dressed in a seamless white gown with a white veil, her hands joined in prayer. Asked who she was, the woman answered, “Ndi Nyina wa Jambo,” which means “I am the Mother of the Word.” Our Lady asked that her companions have more faith, and that people pray with sincerity.",
   },
   {
     name: "Nathalie Mukamazimpaka",
     first: "From 12 January 1982",
     summary:
-      "A fellow student whose messages carried a special call to suffering offered in love — prayer, penance, and mortification for the conversion of sinners. Nathalie remained in Kibeho after the apparitions, living quietly at the shrine and giving her life to prayer.",
+      "A fellow student whose messages carried a special call to suffering offered in love: prayer, penance, and mortification for the conversion of sinners. Nathalie remained in Kibeho after the apparitions, living quietly at the shrine and giving her life to prayer.",
   },
   {
     name: "Marie Claire Mukangango",
     first: "From 2 March 1982",
     summary:
-      "At first she mocked the other visionaries and doubted them openly — until Our Lady appeared to her too. To Marie Claire was entrusted one particular mission: to make known again throughout the world the Rosary of the Seven Sorrows, an ancient devotion that had been largely forgotten. Her apparitions ended on 15 September 1982, the feast of Our Lady of Sorrows.",
+      "At first she mocked the other visionaries and doubted them openly, until Our Lady appeared to her too. To Marie Claire was entrusted one particular mission: to make known again throughout the world the Rosary of the Seven Sorrows, an ancient devotion that had been largely forgotten. Her apparitions ended on 15 September 1982, the feast of Our Lady of Sorrows.",
   },
 ];
 
 export const KIBEHO_TIMELINE: { date: string; event: string }[] = [
-  { date: "28 Nov 1981", event: "Our Lady first appears to Alphonsine Mumureke in the dining hall of Kibeho College, naming herself Nyina wa Jambo — Mother of the Word." },
+  { date: "28 Nov 1981", event: "Our Lady first appears to Alphonsine Mumureke in the dining hall of Kibeho College, naming herself Nyina wa Jambo, Mother of the Word." },
   { date: "12 Jan 1982", event: "Nathalie Mukamazimpaka begins to receive apparitions." },
   { date: "2 Mar 1982", event: "Marie Claire Mukangango, once a skeptic, is chosen to spread the Rosary of the Seven Sorrows." },
-  { date: "15 Aug 1982", event: "On the Assumption, before a large crowd, the visionaries weep at terrifying visions — a river of blood, bodies abandoned without burial, a land in flames." },
+  { date: "15 Aug 1982", event: "On the Assumption, before a large crowd, the visionaries weep at terrifying visions: a river of blood, bodies abandoned without burial, a land in flames." },
   { date: "15 Sep 1982", event: "Marie Claire’s final apparition, on the feast of Our Lady of Sorrows." },
   { date: "28 Nov 1989", event: "Alphonsine’s last public apparition, eight years to the day after the first." },
   { date: "1994", event: "The Rwandan genocide. Many came to see the visions of 15 August 1982 as a warning of what was to come; Kibeho itself became a place of great suffering." },
@@ -275,7 +275,7 @@ export const KIBEHO_TIMELINE: { date: string; event: string }[] = [
 export const KIBEHO_MESSAGES: { title: string; text: string }[] = [
   {
     title: "Pray with the heart",
-    text: "Our Lady asked again and again for prayer that is sincere — not words recited by habit, but hearts turned truly toward God. She asked especially for the Rosary, and for the Rosary of the Seven Sorrows.",
+    text: "Our Lady asked again and again for prayer that is sincere: not words recited by habit, but hearts turned truly toward God. She asked especially for the Rosary, and for the Rosary of the Seven Sorrows.",
   },
   {
     title: "Repent and be converted",
@@ -283,11 +283,11 @@ export const KIBEHO_MESSAGES: { title: string; text: string }[] = [
   },
   {
     title: "Fasting and penance",
-    text: "She asked for fasting and for small sacrifices offered in love — suffering accepted and united to the sufferings of her Son for the salvation of souls.",
+    text: "She asked for fasting and for small sacrifices offered in love, with suffering accepted and united to the sufferings of her Son for the salvation of souls.",
   },
   {
     title: "Humility and love",
-    text: "She asked for humility, and that we love one another as her Son loved us — so that we may be, as the Kibeho prayer says, “beautiful flowers diffusing their pleasant fragrance everywhere and upon everyone.”",
+    text: "She asked for humility, and that we love one another as her Son loved us, so that we may be, as the Kibeho prayer says, “beautiful flowers diffusing their pleasant fragrance everywhere and upon everyone.”",
   },
 ];
 
@@ -320,19 +320,19 @@ export const PRAY_ALONG_VIDEOS: Video[] = [
     videoId: "ZpDK8biNseE",
     title: "The Rosary of the Seven Sorrows of Our Blessed Mother Mary",
     author: "Carmen Soriano",
-    blurb: "A gentle, prayerful recitation of the whole chaplet — easy to follow from the first prayer to the last.",
+    blurb: "A gentle, prayerful recitation of the whole chaplet, easy to follow from the first prayer to the last.",
   },
   {
     videoId: "DUr5UzrV63I",
     title: "The Rosary of the Seven Sorrows of Mary (Including Meditations)",
     author: "Doug Barry",
-    blurb: "Each sorrow is introduced with a short meditation before the Hail Marys — good for praying slowly and with attention.",
+    blurb: "Each sorrow is introduced with a short meditation before the Hail Marys. Good for praying slowly and with attention.",
   },
   {
     videoId: "LwnqifDJCXM",
     title: "The Chaplet of the Seven Sorrows of Mary",
     author: "Catholic Minute · Ken Yasinski",
-    blurb: "Ken Yasinski leads a calm, steady chaplet — the same voice many know from the daily Rosary.",
+    blurb: "Ken Yasinski leads a calm, steady chaplet in the same voice many know from the daily Rosary.",
   },
 ];
 
@@ -360,7 +360,7 @@ export const OTHER_VIDEOS: Video[] = [
     videoId: "1YVWw4wYMq0",
     title: "7 Sorrows — “The Irresistible Novena”",
     author: "Gabi After Hours",
-    blurb: "Why so many call the Seven Sorrows the irresistible novena — in under a minute.",
+    blurb: "Why so many call the Seven Sorrows the irresistible novena, in under a minute.",
     orientation: "portrait",
   },
 ];

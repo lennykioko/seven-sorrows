@@ -4,7 +4,7 @@ import { VideoCard } from "@/components/VideoCard";
 import { PRAY_ALONG_VIDEOS } from "@/lib/sorrows";
 
 const description =
-  "Pray the Rosary of the Seven Sorrows along with a guide — full guided chaplets from Carmen Soriano, Doug Barry, and Catholic Minute (Ken Yasinski).";
+  "Pray the Rosary of the Seven Sorrows along with a guide: full guided chaplets from Carmen Soriano, Doug Barry, and Catholic Minute (Ken Yasinski).";
 
 export const metadata: Metadata = {
   title: "Pray Along",
@@ -41,7 +41,7 @@ export default function PrayAlongPage() {
       <section className="mt-16 pt-10 border-t border-border">
         <h2 className="eyebrow mb-3">A note before you begin</h2>
         <p className="prose text-text-muted">
-          Guides word the prayers a little differently — that is fine. If you
+          Guides word the prayers a little differently, and that is fine. If you
           would like to follow the words used at Kibeho, keep the{" "}
           <Link href="/pray">full text</Link> open beside the video. If your
           attention strays, come back gently. Our Lady is patient; the point

@@ -175,12 +175,12 @@ ${sorrowPages}
   <h2>The promises</h2>
   <div class="box" style="margin-top:3mm">
     <div class="label" style="margin-top:0">The promise of Kibeho</div>
-    <p style="margin:0">To all who pray this rosary sincerely, meditating on her sorrows, Our Lady promised the grace of true repentance — a heart truly sorry for sin, freed from its guilt, and turned back to God.</p>
+    <p style="margin:0">To all who pray this rosary sincerely, meditating on her sorrows, Our Lady promised the grace of true repentance: a heart truly sorry for sin, freed from its guilt, and turned back to God.</p>
   </div>
   <h3>The seven graces</h3>
   <p class="small">Traditionally revealed to St. Bridget of Sweden, for those who honor Our Lady each day with seven Hail Marys, meditating on her tears and sorrows:</p>
   <ol class="graces">${S.SEVEN_GRACES.map((g) => `<li>${esc(g)}</li>`).join("")}</ol>
-  <p class="small center" style="margin-top:6mm">Scripture references from the New American Bible, Revised Edition.<br>Sacred art: Giotto (Scrovegni Chapel) and Caravaggio — public domain.</p>
+  <p class="small center" style="margin-top:6mm">Scripture references from the New American Bible, Revised Edition.<br>Sacred art: Giotto (Scrovegni Chapel) and Caravaggio (public domain).</p>
 </section>
 
 </body></html>`;

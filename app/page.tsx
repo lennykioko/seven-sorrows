@@ -33,7 +33,7 @@ const WAYS = [
   {
     href: "/pray-along",
     title: "Pray along (video)",
-    body: "Guided Seven Sorrows rosaries — pick a voice and a pace that helps you pray.",
+    body: "Guided Seven Sorrows rosaries. Pick a voice and a pace that helps you pray.",
     cta: "Watch →",
     icon: <polygon points="6 4 20 12 6 20 6 4" />,
   },
@@ -60,7 +60,7 @@ export default function HomePage() {
           <div className="relative aspect-[350/479] rounded-xl overflow-hidden ring-1 ring-border shadow-sm bg-accent-soft">
             <Image
               src="/ourLadyOfKibeho.jpg"
-              alt="The statue of Our Lady of Kibeho in Rwanda — Mary in a white gown and blue veil, hands joined in prayer, a rosary in her hands"
+              alt="The statue of Our Lady of Kibeho in Rwanda: Mary in a white gown and blue veil, hands joined in prayer, a rosary in her hands"
               fill
               priority
               sizes="(min-width: 640px) 240px, 100vw"
@@ -76,8 +76,8 @@ export default function HomePage() {
             The Rosary of the Seven Sorrows
           </h1>
           <p className="prose text-text">
-            At Kibeho, Rwanda, Our Lady — <em>Nyina wa Jambo</em>, Mother of
-            the Word — asked that this ancient rosary be prayed again
+            At Kibeho, Rwanda, Our Lady, <em>Nyina wa Jambo</em> (Mother of
+            the Word), asked that this ancient rosary be prayed again
             throughout the world. Seven sorrows, seven Hail Marys each:
             walking with Mary from Simeon’s prophecy to her Son’s tomb, and
             asking for the grace of true repentance.
@@ -201,7 +201,7 @@ export default function HomePage() {
             Through Marie Claire Mukangango, Our Lady asked that the Rosary of
             the Seven Sorrows be made known again throughout the world. To all
             who pray it sincerely, meditating on her sorrows, she promised the
-            grace of <strong>true repentance</strong> — a heart truly sorry for
+            grace of <strong>true repentance</strong>: a heart truly sorry for
             sin, freed from its guilt, and turned back to God.
           </p>
           <Link

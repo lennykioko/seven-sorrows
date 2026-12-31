@@ -98,7 +98,7 @@ export default async function SorrowPage({ params }: { params: Promise<Params> }
             <blockquote className="font-serif text-[1.125rem] leading-[1.8] italic bg-scripture-bg border-l-[3px] border-scripture-border rounded-r px-6 py-5">
               {s.scriptureText}
             </blockquote>
-            <figcaption className="scripture-citation">— {s.scriptureRef}</figcaption>
+            <figcaption className="scripture-citation">{s.scriptureRef}</figcaption>
           </figure>
         </section>
 

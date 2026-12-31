@@ -17,7 +17,7 @@ import {
 } from "@/lib/sorrows";
 
 const description =
-  "How to pray the Rosary of the Seven Sorrows of Mary, as revived at Kibeho — every prayer in order, with a bead counter and a downloadable PDF for offline use.";
+  "How to pray the Rosary of the Seven Sorrows of Mary, as revived at Kibeho. Every prayer in order, with a bead counter and a downloadable PDF for offline use.";
 
 export const metadata: Metadata = {
   title: "How to Pray",
@@ -68,7 +68,7 @@ export default function PrayPage() {
           </h1>
           <p className="prose text-text">
             As taught by Our Lady of Kibeho. Every prayer is below, in order.
-            Tap the beads as you go if it helps you keep count — or download
+            Tap the beads as you go if it helps you keep count, or download
             the prayer booklet to pray offline.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
@@ -216,7 +216,7 @@ export default function PrayPage() {
 
         <section className="text-center">
           <p className="prose mx-auto text-text-muted mb-5">
-            Keep the prayers with you — the booklet is a small PDF that opens
+            Keep the prayers with you. The booklet is a small PDF that opens
             on any phone or computer, with or without internet.
           </p>
           <DownloadPdfButton variant="primary" />

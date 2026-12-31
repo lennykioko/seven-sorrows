@@ -3,7 +3,7 @@ import { VideoCard } from "@/components/VideoCard";
 import { OTHER_VIDEOS } from "@/lib/sorrows";
 
 const description =
-  "Short teachings on Our Lady of Sorrows and the Seven Sorrows devotion — including the two-part explanation from Gabi After Hours and a word from Fr. Ripperger.";
+  "Short teachings on Our Lady of Sorrows and the Seven Sorrows devotion, including the two-part explanation from Gabi After Hours and a word from Fr. Ripperger.";
 
 export const metadata: Metadata = {
   title: "Videos",
@@ -26,7 +26,7 @@ export default function VideosPage() {
         <p className="prose text-text">
           For those who want to go deeper: who Our Lady of Sorrows is, why
           her sorrows matter, and why this devotion is so loved. Tap a card
-          to watch — each opens in a small player on this page.
+          to watch. Each one opens in a small player on this page.
         </p>
       </header>
 

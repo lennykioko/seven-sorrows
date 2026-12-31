@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: "/kibeho" },
   openGraph: {
-    title: "Our Lady of Kibeho — Mother of the Word",
+    title: "Our Lady of Kibeho, Mother of the Word",
     description,
     url: "/kibeho",
     type: "article",
@@ -56,7 +56,7 @@ export default function KibehoPage() {
           <dl className="mt-4 space-y-2 text-[13px]">
             {[
               ["Where", "Kibeho, southern Rwanda"],
-              ["Title", "Nyina wa Jambo — Mother of the Word"],
+              ["Title", "Nyina wa Jambo (Mother of the Word)"],
               ["Apparitions", "1981 – 1989"],
               ["Approved", "29 June 2001"],
               ["Feast", "28 November"],
@@ -79,8 +79,8 @@ export default function KibehoPage() {
             <p>
               On 28 November 1981, in a small village on a hill in southern
               Rwanda, the Blessed Virgin Mary appeared to a schoolgirl and
-              called herself <em>Nyina wa Jambo</em> — in Kinyarwanda, “Mother
-              of the Word.” Over the following years she spoke to three young
+              called herself <em>Nyina wa Jambo</em>, which is Kinyarwanda for
+              “Mother of the Word.” Over the following years she spoke to three young
               women at Kibeho College, calling the world to prayer from the
               heart, to repentance, and to conversion.
             </p>
@@ -92,7 +92,8 @@ export default function KibehoPage() {
             </p>
           </div>
           <blockquote className="mt-6 font-serif text-[1.25rem] leading-snug italic text-text border-l-[3px] border-gold pl-5">
-            “Ndi Nyina wa Jambo.” — “I am the Mother of the Word.”
+            “Ndi Nyina wa Jambo.” <br />
+            “I am the Mother of the Word.”
           </blockquote>
         </div>
       </header>
@@ -146,7 +147,7 @@ export default function KibehoPage() {
               in flames.
             </p>
             <p>
-              Our Lady’s appeal was urgent: repent, convert, pray — while
+              Our Lady’s appeal was urgent: repent, convert, and pray while
               there is still time. Twelve years later, in 1994, the Rwandan
               genocide took the lives of hundreds of thousands of people, and
               Kibeho itself became a place of terrible suffering. Many came to
@@ -164,7 +165,7 @@ export default function KibehoPage() {
               <p>
                 To Marie Claire Mukangango, Our Lady entrusted a single
                 mission: to make the Rosary of the Seven Sorrows known again
-                throughout the world. It was not new — but it had been largely
+                throughout the world. It was not new, but it had been largely
                 forgotten. Mary asked that it be prayed sincerely, meditating
                 on her sorrows, and promised that those who did so would
                 receive the grace of true repentance for their sins.
@@ -172,7 +173,7 @@ export default function KibehoPage() {
               <p>
                 Marie Claire, who had once laughed at the visionaries, became
                 the devotion’s tireless messenger. Fittingly, her last
-                apparition came on 15 September 1982 — the feast of Our Lady
+                apparition came on 15 September 1982, the feast of Our Lady
                 of Sorrows.
               </p>
             </div>
@@ -203,7 +204,7 @@ export default function KibehoPage() {
           <div className="prose text-text">
             <p>
               Devotion to the sorrows of Mary reaches back to the Gospel
-              itself — to Simeon’s words, “and you yourself a sword will
+              itself, to Simeon’s words, “and you yourself a sword will
               pierce.” In the thirteenth century the Seven Holy Founders of
               the Servite Order (the Servants of Mary) in Florence made the
               sorrows of Our Lady the heart of their life and spread the
@@ -247,7 +248,7 @@ export default function KibehoPage() {
               apparitions to Alphonsine, Nathalie, and Marie Claire were
               worthy of belief. Today the Shrine of Our Lady of Kibeho
               welcomes pilgrims from across Africa and the world, especially
-              on her feast, 28 November — the anniversary of the first
+              on her feast, 28 November, the anniversary of the first
               apparition.
             </p>
           </div>

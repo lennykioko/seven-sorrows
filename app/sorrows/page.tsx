@@ -5,7 +5,7 @@ import { DownloadPdfButton } from "@/components/DownloadPdfButton";
 import { SORROWS } from "@/lib/sorrows";
 
 const description =
-  "The seven sorrows of Mary — from the prophecy of Simeon to the burial of Jesus — each with scripture, a reflection, and its prayer from the Kibeho chaplet.";
+  "The seven sorrows of Mary, from the prophecy of Simeon to the burial of Jesus, each with scripture, a reflection, and its prayer from the Kibeho chaplet.";
 
 export const metadata: Metadata = {
   title: "The Seven Sorrows",
@@ -25,8 +25,8 @@ export default function SorrowsPage() {
         <p className="prose text-text">
           “And you yourself a sword will pierce” (Luke 2:35). The Church
           remembers seven moments when Mary’s heart was pierced by the
-          suffering of her Son. Meditate on one at a time — its scripture,
-          its reflection, and its prayer — then pray one Our Father and seven
+          suffering of her Son. Meditate on one at a time, with its scripture,
+          its reflection, and its prayer, then pray one Our Father and seven
           Hail Marys.
         </p>
         <div className="mt-5">
